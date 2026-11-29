@@ -1,5 +1,5 @@
 {
-  "app_enabled": false,
+  "app_enabled": true,
   "block_message": "Access Restricted by Developer ARJUN PRADHAN.",
   "latest_version_code": 6,
   "update_notes": "Fixed App Counter, Auto Call Reject, Smart Gesture Lock & Brightness Lock!",
