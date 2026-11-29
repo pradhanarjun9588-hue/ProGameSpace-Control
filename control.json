@@ -1,7 +1,7 @@
 {
   "app_enabled": true,
   "block_message": "Access Restricted by Developer ARJUN PRADHAN.",
-  "latest_version_code": 6,
-  "update_notes": "Landscape Mode Scrollable Side-Swipe Panel & Performance Boost!",
-  "apk_download_url": "https://github.com/pradhanarjun9588-hue/ProGameSpace-Control/releases/download/v6.0/app-release.apk"
+  "latest_version_code": 7,
+  "update_notes": "v1.0.1: Fixed Game Audio & Mic Voice Chat during Total Silence!",
+  "apk_download_url": "https://github.com"
 }
